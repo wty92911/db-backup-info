@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私权政策 · db-backup</title>
+<link rel="stylesheet" href="style.css">
+<main>
+<header><a href="./">db-backup</a></header>
+<h1>隐私权政策</h1>
+<p>本政策适用于 db-backup 本地备份工具。此静态说明页不接收数据库文件或 Google 授权凭据。</p>
+<h2>访问与使用</h2>
+<p>工具在本机读取配置的 SQLite 数据库，创建快照并上传到用户授权的 Google 云端硬盘。使用 <code>drive.file</code> 权限创建目录、上传快照及读取备份文件信息，以检查文件是否存在和内容是否一致。</p>
+<h2>存储与共享</h2>
+<p>授权令牌保存在本机，用于执行定时备份。快照存储在本机和用户自己的 Google 云端硬盘。传输使用 HTTPS，工具不对快照额外加密。请限制电脑和备份文件夹的访问权限。</p>
+<p>工具不将 Google 用户数据出售、用于广告或用于训练模型，不将备份发送到开发者服务器。对 Google API 数据的使用和传输遵循 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服务用户数据政策</a>，包括有限使用要求。</p>
+<h2>保留与删除</h2>
+<p>本机按数据库保留最近七份快照。云端文件保留至用户自行删除。用户可以停止定时任务、在 <a href="https://myaccount.google.com/connections">Google 账号连接设置</a>撤销授权，并分别删除本地凭据、快照及云端副本。撤销授权不会自动删除备份。</p>
+<p>如有问题，请联系授权页面列出的用户支持邮箱。</p>
+<footer><a href="./">返回应用简介</a></footer>
+</main>
+</html>
